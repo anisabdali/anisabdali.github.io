@@ -65,3 +65,24 @@ nav .wrap{flex-wrap:nowrap}
 .textlinks{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:22px;font-weight:500}
 .textlinks a{text-decoration-thickness:2px}
 .schema{background:#111;padding:0 0 12px}.schema svg{display:block;width:100%;height:auto}.schema figcaption{color:#bbb;padding:0 14px}
+/* Motion: smooth scroll, page transitions, scroll reveal, hovers */
+html{scroll-behavior:smooth}
+@view-transition{navigation:auto}
+nav{view-transition-name:nav}
+::view-transition-old(root){animation:vt-out .25s ease both}
+::view-transition-new(root){animation:vt-in .35s ease both}
+::view-transition-group(shot){animation-duration:.45s;animation-timing-function:cubic-bezier(.2,.7,.2,1)}
+@keyframes vt-out{to{opacity:0;transform:translateY(-8px)}}
+@keyframes vt-in{from{opacity:0;transform:translateY(12px)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@supports (animation-timeline:view()){
+  .proj,.cv article,.tools>div,.sections>div{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 40%}
+}
+.hero>.wrap>*{animation:rise .6s cubic-bezier(.2,.7,.2,1) both}
+.hero>.wrap>:nth-child(2){animation-delay:.08s}.hero>.wrap>:nth-child(3){animation-delay:.16s}.hero>.wrap>:nth-child(4){animation-delay:.24s}
+.shot img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+a.shot:hover img{transform:scale(1.025)}
+.shot{transition:box-shadow .3s}a.shot:hover{box-shadow:0 26px 50px -24px rgb(0 0 0/.55)}
+a{transition:color .2s,text-decoration-color .2s}
+.textlinks a:hover{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important;transition:none!important;scroll-behavior:auto!important}}
