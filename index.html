@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anis Abdali, data football</title>
+<meta name="claude:search" content="Portfolio personnel d'un élève ingénieur en data appliquée au football : projets d'analyse (corners, possession à partir du tracking) présentés avec leur contexte, leurs étapes et leurs visuels, puis le parcours et les contacts. Mise en page claire et sobre.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="mark" href="index.html">Anis Abdali<span>.</span></a><a href="index.html#projets">Projets</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a><a href="en/index.html" lang="en">EN</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <h1>Anis Abdali</h1>
+  <p class="role">Élève ingénieur à l'École polytechnique</p>
+  <p>Je suis en deuxième année à l'École polytechnique, en intelligence artificielle et mathématiques appliquées. Je m'intéresse à l'analyse de données dans le football. Voici les projets que j'ai réalisés.</p>
+  <p class="textlinks"><a href="https://www.linkedin.com/in/anis-abdali">LinkedIn</a><a href="https://github.com/anisabdali">GitHub</a></p>
+</div></header>
+
+<main>
+<section id="projets" class="band soft"><div class="wrap">
+  <h2 style="margin-bottom:36px">Projets</h2>
+
+  <article class="proj">
+    <div>
+      <p class="kicker">Projet personnel</p>
+      <h3>Les corners du Bayer Leverkusen</h3>
+      <dl class="facts"><dt>Quand</dt><dd>Décembre 2026</dd><dt>Données</dt><dd>StatsBomb, Bundesliga 2023/24</dd><dt>Outils</dt><dd>Python, pandas, mplsoccer</dd></dl>
+      <p>Analyse des corners du Bayer Leverkusen en Bundesliga 2023/24 : qui les tire, avec quelle technique, où tombent les centres et quelles occasions ils créent, pour Leverkusen comme pour ses adversaires.</p>
+      <ol class="made"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Extraire les corners</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 9"/></svg>Qui les tire, et comment</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>Où tombent les centres</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>Ce qu'ils rapportent</li></ol>
+      <p class="textlinks" style="margin-top:0"><a href="corners.html">Étude de cas →</a></p>
+    </div>
+    <a class="shot" href="corners.html"><img src="assets/corners.webp" alt="Page d'analyse des corners du Bayer Leverkusen" width="1600" height="1200" loading="lazy"></a>
+  </article>
+
+  <article class="proj">
+    <div>
+      <p class="kicker">Hackathon More Than A Hack 2027</p>
+      <h3>Qui a le ballon ?</h3>
+      <dl class="facts"><dt>Quand</dt><dd>Octobre à novembre 2026</dd><dt>Organisé par</dt><dd>FC Barcelone, Metrica Sports</dd><dt>Outils</dt><dd>Python, NumPy, pandas</dd></dl>
+      <p>Modèle qui détermine quelle équipe a le ballon à chaque instant d'un match, à partir des données de tracking automatique, y compris quand le ballon n'est pas détecté. Il identifie la bonne équipe sur 86 % des images d'un match test.</p>
+      <ol class="made"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h4M3 19h4M17 5h4M17 19h4M5 3v4M19 3v4M5 17v4M19 17v4"/><circle cx="9" cy="10" r="1.5"/><circle cx="15" cy="9" r="1.5"/><circle cx="13" cy="15" r="1.5"/></svg>Tracking sans ballon</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg>Détecter les arrêts de jeu</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Décoder la possession</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Rejeu interactif</li></ol>
+      <p class="textlinks" style="margin-top:0"><a href="https://anisabdali.github.io/mtah2027-possession/">Démo →</a><a href="https://github.com/anisabdali/mtah2027-possession">Code →</a></p>
+    </div>
+    <a class="shot" href="https://anisabdali.github.io/mtah2027-possession/"><img src="assets/possession.webp" alt="Rejeu d'un match avec la possession réelle et prédite" width="1200" height="627" loading="lazy"></a>
+  </article>
+
+  <article class="proj">
+    <div>
+      <p class="kicker">Projet scientifique collectif, École polytechnique</p>
+      <h3>Segmentation de la choroïde</h3>
+      <dl class="facts"><dt>Quand</dt><dd>Septembre 2026 à mai 2027</dd><dt>Avec</dt><dd>L'hôpital des Quinze-Vingts</dd><dt>Outils</dt><dd>Python, PyTorch, U-Net</dd></dl>
+      <p>Segmentation des vaisseaux de la choroïde, une couche de l'œil, sur des images OCT, par deep learning. Je suis responsable de la partie segmentation, au sein d'une équipe de six élèves.</p>
+      <ol class="made"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>Images OCT</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Segmentation U-Net</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Contraintes de cohérence</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg>Nouvelles données d'entraînement</li></ol>
+    </div>
+    <figure class="shot schema"><svg viewBox="0 0 600 340" role="img" aria-label="Schéma de coupe OCT de la rétine et de la choroïde">
+<rect width="600" height="340" fill="#111"/>
+<path d="M0 70 Q150 50 300 72 T600 66 V105 Q450 112 300 100 T0 108Z" fill="#3a3a3a"/>
+<path d="M0 108 Q150 100 300 100 T600 105 V160 Q450 170 300 158 T0 166Z" fill="#555"/>
+<path d="M0 166 Q150 158 300 158 T600 160 V176 Q450 184 300 174 T0 182Z" fill="#bbb"/>
+<path d="M0 182 Q150 174 300 174 T600 176 V262 Q450 280 300 258 T0 268Z" fill="#E4572E" opacity=".85"/>
+<g fill="#111" opacity=".55"><ellipse cx="70" cy="222" rx="26" ry="11"/><ellipse cx="160" cy="214" rx="18" ry="9"/><ellipse cx="250" cy="226" rx="30" ry="12"/><ellipse cx="350" cy="214" rx="20" ry="9"/><ellipse cx="440" cy="228" rx="28" ry="12"/><ellipse cx="530" cy="218" rx="22" ry="10"/></g>
+<path d="M0 268 Q150 258 300 258 T600 262 V340 H0Z" fill="#2a2a2a"/>
+<g fill="#fff" font-family="Inter,sans-serif" font-size="15"><text x="16" y="94">Rétine</text><text x="16" y="248" font-weight="600">Choroïde</text><text x="16" y="304">Sclère</text></g>
+</svg><figcaption>Schéma d'une coupe OCT : la choroïde est la couche à segmenter.</figcaption></figure>
+  </article>
+</div></section>
+
+<section id="parcours" class="band"><div class="wrap">
+  <h2>Parcours</h2>
+  <p class="sub">Formation</p>
+  <div class="cv">
+    <article><span class="when">2025 – 2028</span><h3>École polytechnique</h3><p>Cycle ingénieur, intelligence artificielle et mathématiques appliquées. GPA de 4,0/4,0 en première année.</p></article>
+    <article><span class="when">2023 – 2025</span><h3>Classe préparatoire MPSI/MP*</h3><p>Lycée Champollion, Grenoble. Classé premier sur 127 élèves.</p></article>
+  </div>
+  <p class="sub">Activités</p>
+  <div class="cv">
+    <article><span class="when">Depuis 2025</span><h3>Équipe de football de l'École polytechnique</h3><p>Équipe première, en division 1 universitaire d'Île-de-France.</p></article>
+  </div>
+  <p class="sub">Outils</p>
+  <dl class="tools">
+    <div><dt>Langages</dt><dd>Python, SQL</dd></div>
+    <div><dt>Analyse et modèles</dt><dd>pandas, NumPy, matplotlib, mplsoccer, PyTorch</dd></div>
+    <div><dt>Données football</dt><dd>Événements (StatsBomb), tracking (Metrica, DFL)</dd></div>
+  </dl>
+</div></section>
+
+<section id="contact" class="band soft"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="textlinks"><a href="https://www.linkedin.com/in/anis-abdali">LinkedIn</a><a href="https://github.com/anisabdali">GitHub</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">Anis Abdali</div></footer>
+</body>
+</html>

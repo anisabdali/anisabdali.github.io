@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bayer Leverkusen corners</title>
+<meta name="claude:search" content="Football data case study on Bayer Leverkusen's corners in the 2023/24 Bundesliga: the project, method, results and limitations, with the summary visual.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="mark" href="index.html">Anis Abdali<span>.</span></a><a href="index.html#projects">Projects</a><a href="index.html#background">Background</a><a href="index.html#contact">Contact</a><a href="../corners.html" lang="fr">FR</a></div></nav>
+
+<main class="case">
+<header class="band" style="padding-bottom:24px"><div class="wrap">
+  <p class="kicker"><a href="index.html#projets" style="text-decoration:none">← Projects</a></p>
+  <h1>Bayer Leverkusen corners</h1>
+  <div class="meta"><div><span>When</span>December 2026</div><div><span>Type</span>Personal project</div><div><span>Data</span>StatsBomb, Bundesliga 2023/24</div><div><span>Tools</span>Python, pandas, mplsoccer</div></div>
+</div></header>
+<section class="band soft" style="padding-top:40px"><div class="wrap">
+  <figure class="shot"><img src="../assets/corners-en.webp" alt="Summary page: where crosses land from each side, main takers, xG per corner won and conceded" width="1600" height="1200"></figure>
+</div></section>
+<section class="band"><div class="wrap sections">
+  <div><h2>The project</h2><p>Analysis of Bayer Leverkusen's corners over the 2023/24 Bundesliga season, using StatsBomb event data: who takes them, with which technique, where the crosses land and what chances they create. The same analysis is done for opponents' corners.</p>
+  <h2>Method</h2><p>Each corner is classified by side and by delivery technique (inswinging, outswinging, straight). A corner counts as short when the first pass is under 15 metres. Cross landing points are split into three zones bounded by the posts. Finally, each corner is linked to the shots that follow within 10 seconds in the same possession, to measure the xG it creates directly.</p></div>
+  <div><h2>Results</h2>
+  <p>Grimaldo and Hofmann take almost all the corners. Wirtz takes fewer, but plays nearly half of them short.</p>
+  <p>Crosses mostly target the near post, from both sides.</p>
+  <p>A direct cross creates about twice as much xG as a short corner.</p>
+  <p>Per corner, opponents create slightly more danger than Leverkusen (0.038 xG against 0.029), but Leverkusen win twice as many corners as they concede.</p>
+  <h2>Limitations</h2><p>The analysis covers a single season, and Leverkusen conceded very few goals from corners: too few to judge their defending. Event data does not give player positions at the moment of the cross, so positioning in the box is not analysed.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Anis Abdali</div></footer>
+</body>
+</html>

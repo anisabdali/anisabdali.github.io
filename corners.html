@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Corners du Bayer Leverkusen</title>
+<meta name="claude:search" content="Étude de cas d'analyse de données football sur les corners du Bayer Leverkusen en Bundesliga 2023/24 : la question du staff, la méthode, les résultats et les limites, avec la page visuelle de synthèse.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="mark" href="index.html">Anis Abdali<span>.</span></a><a href="index.html#projets">Projets</a><a href="index.html#parcours">Parcours</a><a href="index.html#contact">Contact</a><a href="en/corners.html" lang="en">EN</a></div></nav>
+
+<main class="case">
+<header class="band" style="padding-bottom:24px"><div class="wrap">
+  <p class="kicker"><a href="index.html#projets" style="text-decoration:none">← Projets</a></p>
+  <h1>Les corners du Bayer Leverkusen</h1>
+  <div class="meta"><div><span>Quand</span>Décembre 2026</div><div><span>Type</span>Projet personnel</div><div><span>Données</span>StatsBomb, Bundesliga 2023/24</div><div><span>Outils</span>Python, pandas, mplsoccer</div></div>
+</div></header>
+<section class="band soft" style="padding-top:40px"><div class="wrap">
+  <figure class="shot"><img src="assets/corners.webp" alt="Page de synthèse : points de chute des centres de chaque côté, principaux tireurs, xG par corner obtenu et concédé" width="1600" height="1200"></figure>
+</div></section>
+<section class="band"><div class="wrap sections">
+  <div><h2>Le projet</h2><p>Analyse des corners du Bayer Leverkusen sur la saison 2023/24 de Bundesliga, à partir des données d'événements StatsBomb : qui les tire, avec quelle technique, où tombent les centres et quelles occasions ils créent. Le même travail est fait sur les corners adverses.</p>
+  <h2>Méthode</h2><p>Chaque corner est classé par côté et par technique de frappe (rentrant, sortant, tendu). Un corner est considéré comme joué court quand la première passe fait moins de 15 mètres. Les points de chute des centres sont découpés en trois zones, délimitées par les poteaux. Enfin, chaque corner est relié aux tirs qui suivent dans les 10 secondes, dans la même possession, pour mesurer l'xG qu'il crée directement.</p></div>
+  <div><h2>Résultats</h2>
+  <p>Grimaldo et Hofmann tirent presque tous les corners. Wirtz en tire moins, mais les joue court près d'une fois sur deux.</p>
+  <p>Les centres visent surtout le premier poteau, des deux côtés.</p>
+  <p>Un centre direct crée environ deux fois plus d'xG qu'un corner joué court.</p>
+  <p>Par corner, les adversaires créent un peu plus de danger que Leverkusen (0,038 xG contre 0,029), mais Leverkusen obtient deux fois plus de corners qu'il n'en concède.</p>
+  <h2>Limites</h2><p>L'analyse porte sur une seule saison, et Leverkusen a encaissé très peu de buts sur corner : c'est trop peu pour juger sa défense. Les données d'événements ne donnent pas la position des joueurs au moment du centre, donc le placement dans la surface n'est pas analysé.</p></div>
+</div></section>
+</main>
+<footer><div class="wrap">Anis Abdali</div></footer>
+</body>
+</html>

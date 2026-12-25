@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anis Abdali, data football</title>
+<meta name="claude:search" content="Personal portfolio of an engineering student working on football data: analysis projects (corners, possession from tracking data) with their context, steps and visuals, then background and contact links.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav><div class="wrap"><a class="mark" href="index.html">Anis Abdali<span>.</span></a><a href="index.html#projects">Projects</a><a href="index.html#background">Background</a><a href="index.html#contact">Contact</a><a href="../index.html" lang="fr">FR</a></div></nav>
+
+<header class="band hero"><div class="wrap">
+  <h1>Anis Abdali</h1>
+  <p class="role">Engineering student at École polytechnique</p>
+  <p>I am a second-year student at École polytechnique, France's leading engineering school, specialising in artificial intelligence and applied mathematics. I am interested in data analysis in football. Here are the projects I have worked on.</p>
+  <p class="textlinks"><a href="https://www.linkedin.com/in/anis-abdali">LinkedIn</a><a href="https://github.com/anisabdali">GitHub</a></p>
+</div></header>
+
+<main>
+<section id="projects" class="band soft"><div class="wrap">
+  <h2 style="margin-bottom:36px">Projects</h2>
+
+  <article class="proj">
+    <div>
+      <p class="kicker">Personal project</p>
+      <h3>Bayer Leverkusen corners</h3>
+      <dl class="facts"><dt>When</dt><dd>December 2026</dd><dt>Data</dt><dd>StatsBomb, Bundesliga 2023/24</dd><dt>Tools</dt><dd>Python, pandas, mplsoccer</dd></dl>
+      <p>Analysis of Bayer Leverkusen's corners in the 2023/24 Bundesliga: who takes them, with which technique, where the crosses land and what chances they create, for Leverkusen and for their opponents.</p>
+      <ol class="made"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Extract the corners</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 7V3M16 10l4-1M14.5 14.5l2.5 3.5M9.5 14.5L7 18M8 10L4 9"/></svg>Who takes them, and how</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>Where crosses land</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg>What they produce</li></ol>
+      <p class="textlinks" style="margin-top:0"><a href="corners.html">Case study →</a></p>
+    </div>
+    <a class="shot" href="corners.html"><img src="../assets/corners-en.webp" alt="Bayer Leverkusen corner analysis page" width="1600" height="1200" loading="lazy"></a>
+  </article>
+
+  <article class="proj">
+    <div>
+      <p class="kicker">Hackathon More Than A Hack 2027</p>
+      <h3>Who has the ball?</h3>
+      <dl class="facts"><dt>When</dt><dd>October to November 2026</dd><dt>Organised by</dt><dd>FC Barcelona, Metrica Sports</dd><dt>Tools</dt><dd>Python, NumPy, pandas</dd></dl>
+      <p>A model that determines which team has the ball at every moment of a match from automated tracking data, including when the ball is not detected. It identifies the right team in 86% of the frames of a test match.</p>
+      <ol class="made"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h4M3 19h4M17 5h4M17 19h4M5 3v4M19 3v4M5 17v4M19 17v4"/><circle cx="9" cy="10" r="1.5"/><circle cx="15" cy="9" r="1.5"/><circle cx="13" cy="15" r="1.5"/></svg>Tracking without the ball</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M10 9v6M14 9v6"/></svg>Detect stoppages</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg>Decode possession</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/></svg>Interactive replay</li></ol>
+      <p class="textlinks" style="margin-top:0"><a href="https://anisabdali.github.io/mtah2027-possession/">Demo →</a><a href="https://github.com/anisabdali/mtah2027-possession">Code →</a></p>
+    </div>
+    <a class="shot" href="https://anisabdali.github.io/mtah2027-possession/"><img src="../assets/possession.webp" alt="Match replay with actual and predicted possession" width="1200" height="627" loading="lazy"></a>
+  </article>
+
+  <article class="proj">
+    <div>
+      <p class="kicker">Collective scientific project, École polytechnique</p>
+      <h3>Choroid segmentation</h3>
+      <dl class="facts"><dt>When</dt><dd>September 2026 to May 2027</dd><dt>With</dt><dd>Quinze-Vingts National Eye Hospital, Paris</dd><dt>Tools</dt><dd>Python, PyTorch, U-Net</dd></dl>
+      <p>Deep learning segmentation of the vessels of the choroid, a layer of the eye, on OCT scans. This is a year-long research project with a team of six students, in which I lead the segmentation work.</p>
+      <ol class="made"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>OCT scans</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg>Segmentation U-Net</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg>Consistency constraints</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v4h-4"/></svg>New training data</li></ol>
+    </div>
+    <figure class="shot schema"><svg viewBox="0 0 600 340" role="img" aria-label="Diagram of an OCT cross-section of the retina and choroid">
+<rect width="600" height="340" fill="#111"/>
+<path d="M0 70 Q150 50 300 72 T600 66 V105 Q450 112 300 100 T0 108Z" fill="#3a3a3a"/>
+<path d="M0 108 Q150 100 300 100 T600 105 V160 Q450 170 300 158 T0 166Z" fill="#555"/>
+<path d="M0 166 Q150 158 300 158 T600 160 V176 Q450 184 300 174 T0 182Z" fill="#bbb"/>
+<path d="M0 182 Q150 174 300 174 T600 176 V262 Q450 280 300 258 T0 268Z" fill="#E4572E" opacity=".85"/>
+<g fill="#111" opacity=".55"><ellipse cx="70" cy="222" rx="26" ry="11"/><ellipse cx="160" cy="214" rx="18" ry="9"/><ellipse cx="250" cy="226" rx="30" ry="12"/><ellipse cx="350" cy="214" rx="20" ry="9"/><ellipse cx="440" cy="228" rx="28" ry="12"/><ellipse cx="530" cy="218" rx="22" ry="10"/></g>
+<path d="M0 268 Q150 258 300 258 T600 262 V340 H0Z" fill="#2a2a2a"/>
+<g fill="#fff" font-family="Inter,sans-serif" font-size="15"><text x="16" y="94">Retina</text><text x="16" y="248" font-weight="600">Choroid</text><text x="16" y="304">Sclera</text></g>
+</svg><figcaption>Diagram of an OCT cross-section: the choroid is the layer to segment.</figcaption></figure>
+  </article>
+</div></section>
+
+<section id="background" class="band"><div class="wrap">
+  <h2>Background</h2>
+  <p class="sub">Education</p>
+  <div class="cv">
+    <article><span class="when">2025 – 2028</span><h3>École polytechnique</h3><p>Ingénieur polytechnicien programme (Master's level), artificial intelligence and applied mathematics. GPA 4.0/4.0 in first year.</p></article>
+    <article><span class="when">2023 – 2025</span><h3>Classes préparatoires MPSI/MP*</h3><p>Lycée Champollion, Grenoble. Two-year intensive programme in mathematics and physics that prepares for the competitive entrance exams to the French grandes écoles. Ranked first out of 127 students.</p></article>
+  </div>
+  <p class="sub">Activities</p>
+  <div class="cv">
+    <article><span class="when">Since 2025</span><h3>École polytechnique football team</h3><p>First team, in the top division of the Paris-region university league.</p></article>
+  </div>
+  <p class="sub">Tools</p>
+  <dl class="tools">
+    <div><dt>Languages</dt><dd>Python, SQL</dd></div>
+    <div><dt>Analysis and models</dt><dd>pandas, NumPy, matplotlib, mplsoccer, PyTorch</dd></div>
+    <div><dt>Football data</dt><dd>Event data (StatsBomb), tracking data (Metrica, DFL)</dd></div>
+  </dl>
+</div></section>
+
+<section id="contact" class="band soft"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="textlinks"><a href="https://www.linkedin.com/in/anis-abdali">LinkedIn</a><a href="https://github.com/anisabdali">GitHub</a></p>
+</div></section>
+</main>
+<footer><div class="wrap">Anis Abdali</div></footer>
+</body>
+</html>
